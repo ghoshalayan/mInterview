@@ -1,0 +1,6 @@
+{
+  "name": "Voice AI Chatbot",
+  "description": "An ultra-low latency voice AI chatbot featuring resume context parsing, JD alignment, and fully interactive mock technical interviews in landscape mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
